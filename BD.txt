@@ -1,0 +1,25 @@
+
+CREATE DATABASE Hospital;
+USE Hospital;
+ 
+  CREATE TABLE [Pacientes](
+	[PacienteId] [int] IDENTITY(1,1) NOT NULL,
+	[TipoDocumento] [varchar](30) NULL,	
+	[NumeroDcumento] [varchar](30) NULL,	
+	[NombrePaciente] [varchar](150) NULL,	
+	[FechaNacimiento]  [varchar](150) NULL,	
+	[Correo][varchar](150) NULL,
+	[Genero] [varchar](10) NULL,
+	[Direccion] [varchar](150) NULL,
+	[Telefono] [varchar](15) NULL,
+	[Estado] [varchar](15) NULL,
+	[FechaCreacion] [varchar](15) NULL,
+	[UsuarioCrea] [varchar](15) NULL,
+	[FechaModificacion] [varchar](15) NULL,
+	[UsuarioModificacion] [varchar](15) NULL	
+	PRIMARY KEY (PacienteId)
+	);
+	DBCC CHECKIDENT ([Pacientes], RESEED,1); -- obliga a que el contador de llave primaria empiece en 1 
+	 
+	 
+	
